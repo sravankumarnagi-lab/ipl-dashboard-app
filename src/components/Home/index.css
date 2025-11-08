@@ -1,0 +1,44 @@
+/* Write your CSS here */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background-image: linear-gradient(to bottom, #1e293b, #000000);
+  min-height: 100vh;
+}
+
+.ipl-dashboard-heading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.ipl-logo {
+  width: 50px;
+  height: 50px;
+  margin-right: 15px;
+}
+
+.heading {
+  font-family: 'Bree Serif', serif;
+  font-size: 48px;
+  color: #ffffff;
+}
+
+.teams-list {
+  list-style-type: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+/* Loader container */
+[data-testid='loader'] {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}

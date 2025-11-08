@@ -1,0 +1,53 @@
+/* Write your CSS here */
+.latest-match-container {
+  background-color: #1e293b;
+  border-radius: 10px;
+  padding: 20px;
+  color: #ffffff;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.match-details-left,
+.match-details-right {
+  flex-basis: 30%;
+  text-align: center;
+}
+
+.match-details-center {
+  flex-basis: 30%;
+  display: flex;
+  justify-content: center;
+}
+
+.competing-team-name {
+  font-family: 'Bree Serif', serif;
+  font-size: 24px;
+}
+
+.match-date {
+  font-size: 18px;
+}
+
+.match-venue,
+.match-result,
+.match-innings-heading,
+.match-innings-text {
+  font-family: 'Bree Serif', serif;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+.latest-match-logo {
+  width: 100px;
+  height: 100px;
+}
+
+.divider {
+  border: 1px solid #ffffff;
+  width: 100%;
+  margin: 20px 0;
+}
